@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Form</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f6fc;
+    }
+
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background-color: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+    }
+
+    .navbar .brand {
+      font-size: 20px;
+      font-weight: bold;
+      color: #00bfa6;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #333;
+      font-size: 16px;
+    }
+
+    .navbar ul li a:hover {
+      color: #457c74;
+    }
+
+
+    .form-container {
+      width: 350px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: #f395ac;
+      border-radius: 8px;
+      color: black;
+    }
+
+    .form-container label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    .form-container input[type="text"],
+    .form-container input[type="email"],
+    .form-container input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .form-container input[type="radio"] {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="brand">DemoBrand</div>
+    <ul>
+      <li><a href="#">Intro</a></li>
+      <li><a href="#">Features</a></li>
+      <li><a href="#">Examples</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Form -->
+  <div class="form-container">
+    <form>
+      <label>Enter your full name:</label>
+      <input type="text" name="fullname" required>
+
+      <label>Enter your email:</label>
+      <input type="email" name="email" required>
+
+      <label>Enter your password:</label>
+      <input type="password" name="password" required>
+
+      <label>Confirm your password:</label>
+      <input type="password" name="confirmpassword" required>
+
+      <label>Enter your gender:</label>
+      <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female
+    </form>
+  </div>
+
+</body>
+</html>
